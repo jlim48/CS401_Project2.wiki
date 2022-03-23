@@ -6,6 +6,6 @@ AddressEntry class puts each contact as individual instances. AddressBook class 
 
 AddressBookApplicationGUI is where the main GUI method is run. AddAddressEntry is the dialog window that adds the AddressEntry to the AddressBook. RemoveDialog is the dialog window that removes an AddressEntry from the AddressBook.
 
-The TreeMap and TreeSet are used for this project. Loading is O(n), adding is O(ln n) due to the sorting, removal is O(ln n), find is O(ln n), listing is O(n), and saving is O(n).
+The TreeMap and TreeSet are used for this project. Loading is O(n), adding is O(ln n), removal is O(ln n), find is O(ln n), listing is O(n), and saving is O(n).
 
 **Scrum Board** ZenHub Board Screenshot
