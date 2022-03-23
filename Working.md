@@ -14,6 +14,6 @@ Screenshots in a word document
 
 **Work Instance 3**
 
-![Work Instance 3 Screenshot](https://github.com/jlim48/CS401_Project2/blob/077d956cd524d09a8a9f86d3be52c3ffae2897e4/docs/Screenshot%20at%202022-03-23%2015-39-07.png)
+![Work Instance 3 Screenshot](https://github.com/jlim48/CS401_Project2/blob/077d956cd524d09a8a9f86d3be52c3ffae2897e4/docs/Screenshot%20at%202022-03-23%2015-39-17.png)
 
-![Database 3](https://github.com/jlim48/CS401_Project2/blob/da2336b1ed538ff25e7ecd93da2ba9bcdc0cda2c/docs/Screenshot%20at%202022-03-23%2015-39-07.png)
+![Database 3](https://github.com/jlim48/CS401_Project2/blob/077d956cd524d09a8a9f86d3be52c3ffae2897e4/docs/Screenshot%20at%202022-03-23%2015-39-07.png)
