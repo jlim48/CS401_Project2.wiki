@@ -8,4 +8,5 @@ AddressBookApplicationGUI is where the main GUI method is run. AddAddressEntry i
 
 The TreeMap and TreeSet are used for this project. Loading is O(n), adding is O(ln n), removal is O(ln n), find is O(ln n), listing is O(n), and saving is O(n).
 
-**Scrum Board** ZenHub Board Screenshot
+**Scrum Board**
+![ZenHub Board Screenshot](https://github.com/jlim48/CS401_Project2/blob/010ddba2275362efb8af630e2d610888ad0881f2/docs/Screenshot%20at%202022-03-23%2009-01-15.png)
